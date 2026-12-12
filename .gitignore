@@ -1,0 +1,5 @@
+.env
+.DS_Store
+__pycache__/
+*.pyc
+!utils/__pycache__/signer.cpython-310.pyc
